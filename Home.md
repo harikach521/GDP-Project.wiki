@@ -41,11 +41,11 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 
 
 > 1.     Environment Setup:  AWS  * (Setting up AWS Data Source)
-> 2.     DAS_01.  *  The system shall be able to Register any user  *  (Registration -- front end)
-> 3.     DAS_01.1.  *  The system shall be able to provide a Registration  page with the following fields Name, DOB, gender, age, height, weight, email, password, contact number and a button for register  *  (persisting information while registering
-> 4.     DAS_01.2.  *  The system shall be able to store the user information(Name, DOB, gender, age, height, weight, email, password, contact number) in Data source(TBD)  *  password reset through email
-> 5.     DAS_02.  *  The system shall be able to provide a login page  *  login UI 
-> 6.     DAS_02.1.  *  The system shall be able to provide a login page with two text fields i.e.  email and password and a button to login.  *  login backend
-> 7.     DAS_02.2.  *  The System should be able retrieve user information from data source and should compare it with user inputs provided in DAS_02.1
+> 2.     DAS_01.    The system shall be able to Register any user  *  (Registration -- front end)
+> 3.     DAS_01.1.  The system shall be able to provide a Registration  page with the following fields Name, DOB, gender, age, height, weight, email, password, contact number and a button for register  *  (persisting information while registering
+> 4.     DAS_01.2.  The system shall be able to store the user information(Name, DOB, gender, age, height, weight, email, password, contact number) in Data source(TBD)  *  password reset through email
+> 5.     DAS_02.    The system shall be able to provide a login page  *  login UI 
+> 6.     DAS_02.1.  The system shall be able to provide a login page with two text fields i.e.  email and password and a button to login.  *  login backend
+> 7.     DAS_02.2.  The System should be able retrieve user information from data source and should compare it with user inputs provided in DAS_02.1
 
 
