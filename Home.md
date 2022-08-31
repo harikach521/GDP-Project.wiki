@@ -47,5 +47,6 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 > 5.     DAS_02.    The system shall be able to provide a login page  *  login UI 
 > 6.     DAS_02.1.  The system shall be able to provide a login page with two text fields i.e.  email and password and a button to login.  *  login backend
 > 7.     DAS_02.2.  The System should be able retrieve user information from data source and should compare it with user inputs provided in DAS_02.1
+> 8.     DAS_03.    Need to check possibility for Face Detection using Python.
 
 
