@@ -51,7 +51,7 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 > 9.     DAS_04.    Database setup.
 
 
-**Sprint Backlog Sprint 2- (9/14 to 9/28)**
+**Sprint Backlog Sprint 2- (9/7 to 9/21)**
 
 > 1.     Data Services setup to finalize registration and login functionalities.
 > 2.     Finalize datasets for Pulse rate monitoring.
