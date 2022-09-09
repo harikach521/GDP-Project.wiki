@@ -51,3 +51,8 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 > 9.     DAS_04.    Database setup.
 
 
+**Sprint Backlog Sprint 2- (9/14 to 9/28)**
+
+> 1.     Data Services setup to finalize registration and login functionalities.
+
+
