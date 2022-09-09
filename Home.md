@@ -54,5 +54,7 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 **Sprint Backlog Sprint 2- (9/14 to 9/28)**
 
 > 1.     Data Services setup to finalize registration and login functionalities.
+> 2.     Finalize datasets for Pulse rate monitoring.
+> 3.     Finalize Face detection functionality using Python. 
 
 
