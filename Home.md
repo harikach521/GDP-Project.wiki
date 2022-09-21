@@ -62,5 +62,5 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 
 > 1.     Will complete Face Detection Functionality.
 > 2.     Will complete all Data Services for all the functionalities with test data.
-> 3.     Will look into UI bugs.
+> 3.     Will look into tasks like UI bugs, Forgot password functionality.
 
