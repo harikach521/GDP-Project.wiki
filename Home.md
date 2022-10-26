@@ -66,10 +66,9 @@ DAS_07.The system shall be able to provide feasibility in selecting sounds or vo
 
 **Spring Backlog Sprint 4- (10/5 to 10/26)**
 
-> 1.     Work on mobile application
-> 2.     Getting simulated data for traffic signs
-> 3.     Finding out algorithms for identifying traffic signs
-> 4.     Implementation of identification of traffic signs
+> 1.     Getting simulated data for traffic signs
+> 2.     Finding out algorithms for identifying traffic signs
+> 3.     Implementation of identification of traffic signs
 
 
 
